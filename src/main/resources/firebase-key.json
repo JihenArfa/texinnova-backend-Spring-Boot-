@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "fabric-defect",
+  "private_key_id": "d1fe0cbde53c541ca54f8b78589b1b40c5014eca",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDN6c7gFzPiUJSt\nwXzTojWepKUHJDY6tYniI2Ev5RqfLM0E6V8gBeFXvb5vVlOgmoWdUrMTiQ5Tbrsk\nzrItIGD/0/gJgVhhtHyuWrwRNTnkcoNT1E17f0HJU5X1IZVk5YzblU+xWHol3cqz\nOOSV2NI5dvCkP/NlUEGYjgVe6iVW5JP8WYmkZRlnT3uEt+X4DAuIrpUMg6o3aEXJ\n5/dP/dhFNIqz1XiQiTpdH2EE79v70p5nABMeq8P3FyBDxf2AdhSEc7L3z9BK6ZKG\nr+04rTi6rGlAdOmV2QYNwuvSehVTmeCSvP8iaPPsZZfnkw5qnZzroN9AqwDelxyS\nWLAVuv/3AgMBAAECggEABJgFQs/+gW7AlzNixT2J5BnfPQ5y3HkLwPN+6d8hUQP7\n9PKYUGVHlqBuKbS4bxpTbDDNCJAKG+Fm1zzg3vHce1VvlxXlv2ET8QRA/6jhodxn\nwqYdyALZ5S0/G+kD/x+OtqCZPQ2KXnx/ihaoWHfhKy5uOVpCsPPX6svfiDN04gBA\nL5SJ6IoAo4HI3i7pCx5BSNNb9jMYNoCavoaiYJIkjJistjJDCDwKfF0WPDiw3l3u\nUPP8JwjycP/ZgBfDe9nfISFZWdCWYBP/OWIKKr4gvLPvoXhZytSmTT4kwMZ587Nu\nnYqVdCHQ5mggUloprO3ZiTyCf8gczD6TWyMHrwAY7QKBgQD+LfcGUAUStPxfdeM+\n2zC6lRe9HqGOrc4NnhpLMGb+1gqBKniw5B5GvGgzICCgQpA93h+EvbhrSwOW2X82\nOdVMIQ28eQwoMEhPVb+Y5nl5bLS8fq+/9DCbvjAEm+9sm+h60X1iKjw9gXziKPxu\n6wxC5zYtYyvkAuN/PI5kONNeLQKBgQDPY1j9dY2JPhPw+UfkjAoeEtXTZs73zVMN\n7xXy/8oPUf1sOQSZbsXoXmDlEnfzzcetMTELWtuFS22IjL2ZWNhlHI92cLKju5h4\n9wrquh6MHsSK4DRDorxwogiZjptpE3pvBZYk0chYUebHajcEyibnEpvNLkx/Y6WJ\nh7p/5P9RMwKBgDz69BfMnNr3FtEkLEfJOHCbEl3p+mKLqjK0KqS9UQh0e4KvmNL/\nd5AK5YjWfV1VetuM7czf413CWnMXbSCqUVT5XR1JgTQnGUIHVXcuXBhYjyfl0O5h\nfEPxJf4FFzTcVrMYjVc+wMMUzMxJfv5xX7ixVdsfvsjuNHwzIApFY9hlAoGAHx5/\nOfkrtc5U27HsMcU5t22IHGKu58wtjEe1+XKcdVQOPPEJWaSfmdCfpX/x8+mK7tgU\nzeliS0wYMYc85AfK4NE6TcF3bM43gN9BChvHfasYPuaJsSR4NkZ6F+CoPUoo8wPZ\nlcjM0UPo5z9u5g8Xa1EFg/JQlET1j/+H4q0QCrUCgYEA1rAB26TFaEYGeofB00SI\ntR25baMXJcR2hORzzBROd3Ur+vkBcPtmHW7qbPRFN9dIF8BuiALvSsPCTwxcX5aF\n1Kb3JcRCWZkF7x0BZFrYFYdqaitj55YzJ3sVzEgcgk1hGECCNxAAYQXUiDLnUB+m\ncoPTYR1araLXJBLRtyk3d9Y=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@fabric-defect.iam.gserviceaccount.com",
+  "client_id": "101358776026288382209",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40fabric-defect.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
